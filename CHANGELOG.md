@@ -46,3 +46,22 @@ All notable changes to the Video Enhancer project will be documented in this fil
 - Movement timing analysis
 - Preview clip generation
 - Countdown timer overlays
+
+## [Unreleased - Phase 2]
+
+### 🧘 Planned Features
+- **Pose Detection**: MediaPipe-based yoga pose recognition
+- **Movement Analysis**: Timing analysis for yoga sequences
+- **Visual Enhancements**: Countdown timers and pose overlays
+- **Enhanced Subtitles**: Pose-aware subtitle generation
+
+### 📋 Development Status
+- ✅ Phase 1: Complete video processing pipeline
+- 🔄 Phase 2: Planning and architecture design
+- ⏳ Phase 3: Web interface and advanced features
+
+### 🛠️ Technical Roadmap
+- Extend `src/vision/` module with MediaPipe
+- Integration with existing subtitle timing
+- Real-time pose classification system
+- Visual overlay generation pipeline

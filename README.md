@@ -201,13 +201,53 @@ Process: Download → Audio → Transcribe → Translate → Subtitles
 - **Python 3.8+** - Runtime environment
 - **Chrome browser** - For YouTube cookie authentication (recommended)
 
-## 🚀 Phase 2 Preview
+## 🚀 Phase 2 Roadmap
 
-Coming next: Advanced video analysis for yoga content
-- **🧘 Pose Detection**: MediaPipe-based yoga pose recognition
-- **⏱️ Movement Analysis**: Timing analysis for yoga sequences  
-- **🎯 Movement Previews**: Generate preview clips for each pose
-- **⏰ Countdown Timers**: Add visual timers for pose holds
+### Next Development Phase: Advanced Video Analysis for Yoga Content
+
+#### 🎯 **Planned Features**
+1. **🧘 Pose Detection**
+   - MediaPipe-based yoga pose recognition
+   - Real-time pose classification
+   - Pose transition detection
+
+2. **⏱️ Movement Analysis** 
+   - Timing analysis for yoga sequences
+   - Pose duration tracking
+   - Movement flow analysis
+
+3. **🎯 Movement Previews**
+   - Generate preview clips for each pose
+   - Automatic pose highlight extraction
+   - Thumbnail generation for poses
+
+4. **⏰ Countdown Timers**
+   - Visual timers for pose holds
+   - Breathing cue overlays
+   - Progressive difficulty indicators
+
+#### 🏗️ **Technical Implementation Plan**
+- Extend `src/vision/` module with MediaPipe integration
+- Add pose detection pipeline to main processing flow
+- Create overlay generation system for visual enhancements
+- Integrate with existing subtitle timing system
+
+#### 📋 **Development Status**
+- ✅ **Phase 1**: Complete video processing pipeline (DONE)
+- 🔄 **Phase 2**: In planning - pose detection and movement analysis
+- ⏳ **Phase 3**: Future - web interface and batch processing
+
+#### 🛠️ **Getting Started with Phase 2**
+```bash
+# Create development branch
+git checkout -b phase2-pose-detection
+
+# Install additional dependencies (when ready)
+pip install mediapipe opencv-python
+
+# Start with pose detection module
+# Development will begin in src/vision/pose_detector.py
+```
 
 ## 🤝 Contributing
 
